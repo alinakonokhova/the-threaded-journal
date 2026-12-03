@@ -1,0 +1,73 @@
+
+/* ========================================
+   THE THREADED JOURNAL
+   Global Design System
+   ======================================== */
+
+/* 1. Brand colours */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --color-ivory: #F5F0E7;
+  --color-linen: #D9CDBB;
+  --color-sage: #A8B49A;
+  --color-dusty-rose: #B88E82;
+  --color-walnut: #655849;
+  --color-olive: #68735B;
+
+  --color-background: var(--color-ivory);
+  --color-text: var(--color-walnut);
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: Arial, sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+}
+
+/* 2. Basic reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* 3. Typography */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+a {
+  color: inherit;
+}
+
+/* 4. Responsive images */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 5. Main content container */
+
+.container {
+  width: 90%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+}

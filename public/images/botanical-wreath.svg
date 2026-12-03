@@ -1,0 +1,58 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140">
+	<style>
+		.s0 { fill: none;stroke: #68735b;stroke-linecap: round;stroke-width: 1.2 } 
+		.s1 { fill: #a8b49a;stroke: #68735b;stroke-linecap: round;stroke-width: 1.2 } 
+	</style>
+	<g id="branch">
+		<path class="s0" d="m76 124c-68-22-62-89-11-110"/>
+		<g style="opacity: .25">
+			<g id="Folder 6">
+				<path class="s1" d="m59.8 119.39q-28.61 12.11-38.04-5.79 21.68-10.74 38.04 5.79z"/>
+				<path class="s1" d="m57 118q-8-24 9-32 12 20-9 32z"/>
+			</g>
+			<g id="Folder 5">
+				<path class="s1" d="m37.32 103.27q-27.25-1.45-27.14-21.55 22.09-0.07 27.14 21.55z"/>
+				<path class="s1" d="m39.76 100.98q-10.76-21.66 3.63-32 16.33 13.36-3.63 32z"/>
+			</g>
+			<g id="Folder 4">
+				<path class="s1" d="m24 73q-24-14-12-30 18 11 12 30z"/>
+				<path class="s1" d="m26 74q6-24 23-22 1 17-23 22z"/>
+			</g>
+			<g id="Folder 3">
+				<path class="s1" d="m28 49q-17-22-1-31 13 16 1 31z"/>
+				<path class="s1" d="m29 49q14-20 29-11-8 16-29 11z"/>
+			</g>
+			<g id="Folder 2">
+				<path class="s1" d="m41 30q-9-21 9-26 6 17-9 26z"/>
+				<path class="s1" d="m42 30q15-16 28-8-8 14-28 8z"/>
+			</g>
+		</g>
+	</g>
+	<g id="branch">
+		<path class="s0" d="m84 124c68-22 62-89 11-110"/>
+		<g style="opacity: .25">
+			<g id="Folder 11">
+				<path class="s1" d="m103.24 117.13q29.47 9.83 37.47-8.75-22.45-9.01-37.47 8.75z"/>
+				<path class="s1" d="m104 116q8-24-9-32-12 20 9 32z"/>
+			</g>
+			<g id="Folder 9">
+				<path class="s1" d="m134 76q24-14 12-30-18 11-12 30z"/>
+				<path class="s1" d="m134 76q-6-24-23-22-1 17 23 22z"/>
+			</g>
+			<g id="Folder 10">
+				<path class="s1" d="m125 99q27-4 25-24-22 2-25 24z"/>
+				<path class="s1" d="m125 99q3-24-14-29-11 18 14 29z"/>
+			</g>
+			<g id="Folder 7">
+				<path class="s1" d="m118 29q9-21-9-26-6 17 9 26z"/>
+				<path class="s1" d="m118 29q-15-16-28-8 8 14 28 8z"/>
+			</g>
+			<g id="Folder 1">
+				<g id="Folder 8">
+					<path class="s1" d="m133 52q17-22 1-31-13 16-1 31z"/>
+					<path class="s1" d="m132 52q-14-20-29-11 8 16 29 11z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
